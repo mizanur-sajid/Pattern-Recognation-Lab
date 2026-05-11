@@ -25,7 +25,7 @@ Set up Python environment with required libraries for Pattern Recognition.
 - Python
 - NumPy
 - Pandas
-- Matplotlib
+- 
 - Scikit-learn
 
 **Outcome:**  
