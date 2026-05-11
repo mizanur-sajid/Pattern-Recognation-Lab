@@ -4,7 +4,7 @@ Pattern Recognition laboratory experiments and implementations for **CSE-410**
 **Department of Computer Science & Engineering**  
 **University of Global Village (UGV), Barisal**  
 **Semester:** 8th  
-**Session:** Winter 2026
+**Session:** Winter-2026
 
 ---
 
